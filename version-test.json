@@ -5,7 +5,14 @@
   "mac": {
     "version": "2.72.0",
     "url": "https://pan.baidu.com/s/1xSDLQO-zXrb5teUxyAt_WA?pwd=n756",
-    "notes": "新增卡拉OK歌词模式和用户交流群；播报条、卡拉OK可换字体颜色和背景（新增微信灰、微信绿），条拉短时按钮自动收进“⋯”；滚轮翻页、能翻回上一章末尾，播报条可回看、自动跨章；修复透明背景下文字有底色和残影、关闭后再打开没反应的问题。"
+    "notes": "新增卡拉OK歌词模式和用户交流群；播报条、卡拉OK可换字体颜色和背景（新增微信灰、微信绿），条拉短时按钮自动收进“⋯”；滚轮翻页、能翻回上一章末尾，播报条可回看、自动跨章；修复透明背景下文字有底色和残影、关闭后再打开没反应的问题。",
+    "asar": {
+      "version": "2.72.69",
+      "url": "https://cdn.jsdelivr.net/gh/eightttttt/weread-mini-update@main/hotupdate/app-2.72.69-darwin-e45.asar",
+      "sha256": "7be65da88b2340956774fe0caac1538a8e8c79f1683971d25e845f04e1edccad",
+      "sig": "9P82/XzoU9BW/ZVefrIu9xDBy3TM7snbpqTGyxofIRfW1EqtiL47XTuujDMrLTSK294oEUMZlvhuN9r7GiVCAw==",
+      "runtime": "darwin-e45"
+    }
   },
   "win7": {
     "version": "2.72.0",
