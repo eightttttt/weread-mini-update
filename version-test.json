@@ -20,10 +20,10 @@
     "notes": "新增卡拉OK歌词模式和用户交流群；播报条、卡拉OK可换字体颜色和背景（新增微信灰、微信绿），条拉短时按钮自动收进“⋯”；滚轮翻页、能翻回上一章末尾，播报条可回看、自动跨章；登录、目录、笔记等弹窗在小窗口里也能完整显示；托盘菜单更紧凑美观；修复多处翻页和显示问题。"
   },
   "asar": {
-    "version": "2.72.73",
-    "url": "https://cdn.jsdelivr.net/gh/eightttttt/weread-mini-update@main/hotupdate/app-2.72.73.asar",
-    "sha256": "b5308744e224c1defd26457840e9db1881de4d73f77c906b64500576a6b7ec92",
-    "sig": "ZqRD0jVHTZS53MjFGW27u1vHUl6XEyJfMyA6FsvOHbEWYQxYaR1O7HE4nWhYF7DAlcqAM5lOfD/KuDY+qBDTDw==",
+    "version": "2.72.74",
+    "url": "https://cdn.jsdelivr.net/gh/eightttttt/weread-mini-update@main/hotupdate/app-2.72.74.asar",
+    "sha256": "3326839a857fb5b525b2a0d1c9118f6d620d9fe7b00581e5a10a0654e4a7d5ee",
+    "sig": "QLC1uQ9x1Jk107J1hC+a7i8CXR8orlufcdR1ulJnsaHsI8dRRK51iu9UXVLIB1imwhcRZ6YYhU0lyHxd+J3EDw==",
     "runtime": "win32-e45"
   }
 }
