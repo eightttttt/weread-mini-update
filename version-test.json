@@ -7,10 +7,10 @@
     "url": "https://pan.baidu.com/s/1xSDLQO-zXrb5teUxyAt_WA?pwd=n756",
     "notes": "新增卡拉OK歌词模式和用户交流群；播报条、卡拉OK可换字体颜色和背景（新增微信灰、微信绿），条拉短时按钮自动收进“⋯”；滚轮翻页、能翻回上一章末尾，播报条可回看、自动跨章；修复透明背景下文字有底色和残影、关闭后再打开没反应的问题。",
     "asar": {
-      "version": "2.72.105",
-      "url": "https://cdn.jsdelivr.net/gh/eightttttt/weread-mini-update@main/hotupdate/app-2.72.105-darwin-e45.asar",
-      "sha256": "c3c50836bef21fa34a4df83124ffabb6f13ace25ae9d410c090f52ee59707dbe",
-      "sig": "Ehx1dN24WSD7WKoR7+I+uoCoHHuUgxDfaq6UYydH+hvHTr2QCimH4PHlYsnOzCkcRQMx2HJ4N81QBIDT1Br1BA==",
+      "version": "2.72.106",
+      "url": "https://cdn.jsdelivr.net/gh/eightttttt/weread-mini-update@main/hotupdate/app-2.72.106-darwin-e45.asar",
+      "sha256": "7175e4ecaeeda269eeb8dd75b3a83e65f1a142baa2ca09d52e3fa81e0db88d8d",
+      "sig": "i2RPGF66uUJRETxLMZG722RnVfVZwl4TmAv+RjpPkVOKnJ2ph+zXpCh5O7CVsXRIHmFgWN0Oh+Qk854AZWxfDQ==",
       "runtime": "darwin-e45"
     }
   },
@@ -19,18 +19,18 @@
     "url": "https://pan.baidu.com/s/1oGRVjsakr1RhLVlZSLPeHw?pwd=eii6",
     "notes": "新增卡拉OK歌词模式和用户交流群；播报条、卡拉OK可换字体颜色和背景（新增微信灰、微信绿），条拉短时按钮自动收进“⋯”；滚轮翻页、能翻回上一章末尾，播报条可回看、自动跨章；登录、目录、笔记等弹窗在小窗口里也能完整显示；托盘菜单更紧凑美观；修复多处翻页和显示问题。",
     "asar": {
-      "version": "2.72.105",
-      "url": "https://cdn.jsdelivr.net/gh/eightttttt/weread-mini-update@main/hotupdate/app-2.72.105-win32-e22.asar",
-      "sha256": "40bd9b2e18b1fdf8d84304a81201b54cc4d2352e597394a9c7a5cc5680e6d13d",
-      "sig": "plHJEcBVzcwWwiBF+F5Dmp7V+/eQmKB6O0bmR4X/2QgKEWwiiViscIcv0kHBy6rk9Uy7HNcRmlAnvPHzzM8FBw==",
+      "version": "2.72.106",
+      "url": "https://cdn.jsdelivr.net/gh/eightttttt/weread-mini-update@main/hotupdate/app-2.72.106-win32-e22.asar",
+      "sha256": "5c97741259c8d6fa913bcc96b14103eded1df23cfe90423e9074e527718ea4ec",
+      "sig": "bPOgn1physLL31mQA57OJ4lcsfSiBhTL1BO9yThvUiRb+UvWQmb/a+48MTGKfHZjJr+o2R/t/V85wXxkyt8SDA==",
       "runtime": "win32-e22"
     }
   },
   "asar": {
-    "version": "2.72.105",
-    "url": "https://cdn.jsdelivr.net/gh/eightttttt/weread-mini-update@main/hotupdate/app-2.72.105.asar",
-    "sha256": "c3c50836bef21fa34a4df83124ffabb6f13ace25ae9d410c090f52ee59707dbe",
-    "sig": "px/wW7/y6VqjVhVCYKsUdTmGQgrJ5wA1osHqO+SBdYwaK8+PWr58D00HUooapyH96NBEfblmLRANXG6oZQzTCQ==",
+    "version": "2.72.106",
+    "url": "https://cdn.jsdelivr.net/gh/eightttttt/weread-mini-update@main/hotupdate/app-2.72.106.asar",
+    "sha256": "7175e4ecaeeda269eeb8dd75b3a83e65f1a142baa2ca09d52e3fa81e0db88d8d",
+    "sig": "GJrSLatku6dilQZmD77kCL0Va288sJZaopPXo/MUyPUYCF3xjeFDrUwQBoyCirPXvK9mcCYo2oU/OBKm6ZzvAA==",
     "runtime": "win32-e45"
   }
 }
