@@ -7,10 +7,10 @@
     "url": "https://pan.baidu.com/s/1xSDLQO-zXrb5teUxyAt_WA?pwd=n756",
     "notes": "新增卡拉OK歌词模式和用户交流群；播报条、卡拉OK可换字体颜色和背景（新增微信灰、微信绿），条拉短时按钮自动收进“⋯”；滚轮翻页、能翻回上一章末尾，播报条可回看、自动跨章；修复透明背景下文字有底色和残影、关闭后再打开没反应的问题。",
     "asar": {
-      "version": "2.72.108",
-      "url": "https://cdn.jsdelivr.net/gh/eightttttt/weread-mini-update@main/hotupdate/app-2.72.108-darwin-e45.asar",
-      "sha256": "0c7ad94578b6340dbb91e4b8503e68c753a877bf8c5fc3980169c3fe3fb473be",
-      "sig": "HejapN7olhevCLHCkZ+P8jgaR/UdJBRK1kivfGSThi8aoC0SJ46GY9QdU9vYsOdtfLZDcLL9UuOwk8x/UCnfDw==",
+      "version": "2.73.1",
+      "url": "https://cdn.jsdelivr.net/gh/eightttttt/weread-mini-update@main/hotupdate/app-2.73.1-darwin-e45.asar",
+      "sha256": "5004a2eba48bab6788fea82dc82c68edd70218b9de45b5ad982bd91b6a3ca65d",
+      "sig": "y6SP/5NeIZnJsfeTQ6dAi6MCEDjErmQ5EcQKljTcjLCKbqEu/40PHjfl2WUf7Zp8n5V7er5/dZdcpJZFHGOEAQ==",
       "runtime": "darwin-e45"
     }
   },
@@ -27,10 +27,10 @@
     }
   },
   "asar": {
-    "version": "2.72.108",
-    "url": "https://cdn.jsdelivr.net/gh/eightttttt/weread-mini-update@main/hotupdate/app-2.72.108.asar",
-    "sha256": "0c7ad94578b6340dbb91e4b8503e68c753a877bf8c5fc3980169c3fe3fb473be",
-    "sig": "WTxAexP/aBLN/onqGvQIU/4wYOBX9UgptHtiID3R8O0S8uQnD0GqshRD6prpH+QU8oaftjQe1HxQvze+MaxDDg==",
+    "version": "2.73.1",
+    "url": "https://cdn.jsdelivr.net/gh/eightttttt/weread-mini-update@main/hotupdate/app-2.73.1.asar",
+    "sha256": "5004a2eba48bab6788fea82dc82c68edd70218b9de45b5ad982bd91b6a3ca65d",
+    "sig": "wj66voIjco8X+jVkywfy3a6Jgy5K5T7ipt8n/TtcPRPTdkebwHqFYTiEHdjB1q5x/0kF7UBjDi9H+wTrqb8DCg==",
     "runtime": "win32-e45"
   }
 }
