@@ -6,13 +6,13 @@
       "id": "month",
       "name": "月度会员",
       "days": 31,
-      "price": "2.00"
+      "price": "3.00"
     },
     {
       "id": "year",
       "name": "年度会员",
       "days": 366,
-      "price": "15.00"
+      "price": "18.00"
     },
     {
       "id": "forever",
